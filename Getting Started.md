@@ -2,7 +2,7 @@ After installation, you must reload any tabs you already opened for the extensio
 
 By default, Disable HTML5 Autoplay will prevent autoplaying without any user intervention. Media with playback controls should function normally when used. If the media does not have any playback controls, try right-clicking on the media and click "Show controls".
 
-###Get to know the user interface
+###The user interface
 
 This extension creates an icon next to the URL bar called a Browser Action. Clicking on the Browser Action causes a Popup to appear. To learn more about Browser Actions and Popups, continue on to the [Browser Action and Popup page](Browser Action and Popup).
 

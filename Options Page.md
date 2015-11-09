@@ -1,6 +1,6 @@
-##General
-
 NOTE: Options are not synced to the cloud. They will always reside in the locally-stored web browser profile on the current machine.
+
+##General
 
 ###Default Mode
 
