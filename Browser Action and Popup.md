@@ -6,7 +6,7 @@ This extension creates an icon next to the address bar (which is called a Browse
 * The number that appears over the icon is the number of autoplay attempts.
 
 When the Browser Action is clicked, a popup will appear with the following:
-* A toggle switch to set the Mode for the current page's domain. Click or tap a Mode to switch to it. The current Mode is shown in the green box. Read more about Modes on the [Modes and Mode Rules page](Modes and Mode Rules.md).
+* A toggle switch to set the Mode for the current page's domain. Click or tap a Mode to switch to it. The current Mode is shown in the green box. Read more about Modes on the [Modes and Mode Rules page](Modes and Mode Rules).
 * A section displaying the total number of autoplay attempts and the total number of media elements
 * A section with the number of media elements and the number of autoplay attempts for each media player type.
 Clicking the name on the top will open the Options page.

@@ -5,13 +5,13 @@
 A Mode is what functionality the extension disables on a page. Currently, there are only two modes:
 * Autoplay - Only autoplay is disabled on the page.
 * Nothing - No features are disabled on the page.
-When disabling autobuffering is implemented, a third Mode will be added. See the [Project Status and Roadmap page](Project Status and Roadmap.md) for more information.
+When disabling autobuffering is implemented, a third Mode will be added. See the [Project Status and Roadmap page](Project Status and Roadmap) for more information.
 
 A Mode Rule is a setting for a domain that specifies what mode that pages from that domain will have.
 
 A Mode Rules List is a collection of Mode Rules. It is viewed and stored (in the local web browser profile) in plain-text format. A Mode Rules List can be configured in two ways:
-* Per domain via the Browser Action Popup (see the [Browser Action and Popup page](Browser Action and Popup.md) page for more information about the Browser Action Popup)
-* Configured manually via the [Options Page](Options Page.md)
+* Per domain via the Browser Action Popup (see the [Browser Action and Popup page](Browser Action and Popup) page for more information about the Browser Action Popup)
+* Configured manually via the [Options Page](Options Page)
 
 NOTE: There is no "whitelist" concept defined in the extension. The Mode Rules List provides equivalent functionality, but it has features that go beyond a whitelist. Please do not use "whitelist" as an alias for Mode Rules List.
 

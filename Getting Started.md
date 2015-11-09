@@ -2,7 +2,7 @@
 
 # Using this extension
 
-To learn what the icon next to the URL bar does, go to the [Browser Action and Popup page](Browser Action and Popup.md).
+To learn what the icon next to the URL bar does, go to the [Browser Action and Popup page](Browser Action and Popup).
 
-If you want to change the extension's behavior on certain sites, go to the [Options Page page](Options Page.md).
+If you want to change the extension's behavior on certain sites, go to the [Options Page page](Options Page).
 

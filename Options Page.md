@@ -4,10 +4,10 @@
 
 ###Default Mode
 
-Specify the Mode that will be used by default. Read more about Modes on the [Modes and Mode Rules page](Modes and Mode Rules.md).
+Specify the Mode that will be used by default. Read more about Modes on the [Modes and Mode Rules page](Modes and Mode Rules).
 
 ##Mode Rules List
 
 Modify the Mode Rules List here. Use "Reset" to revert back to the last saved Mode Rules List.
 
-Read more about the Mode Rules List on the [Modes and Mode Rules page](Modes and Mode Rules.md).
+Read more about the Mode Rules List on the [Modes and Mode Rules page](Modes and Mode Rules).
