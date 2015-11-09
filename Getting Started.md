@@ -1,8 +1,17 @@
-[Go back to Home](/Eloston/disable-html5-autoplay/wiki/)
+After installation, you must reload any tabs you already opened for the extension to take effect.
 
-# Using this extension
+By default, Disable HTML5 Autoplay will prevent autoplaying without any user intervention. Media with playback controls should function normally when used. If the media does not have any playback controls, try right-clicking on the media and click "Show controls".
 
-To learn what the icon next to the URL bar does, go to the [Browser Action and Popup page](Browser Action and Popup).
+###Get to know the user interface
 
-If you want to change the extension's behavior on certain sites, go to the [Options Page page](Options Page).
+This extension creates an icon next to the URL bar called a Browser Action. Clicking on the Browser Action causes a Popup to appear. To learn more about Browser Actions and Popups, continue on to the [Browser Action and Popup page](Browser Action and Popup).
 
+There is also an options page. To access this page, open the Popup and click the dark box at the top. Alternatively, go to `chrome://extensions` and click "Options" in the extension's listing. To learn more, continue on to the [Options Page page](Options Page).
+
+###Helpful pages
+
+To see the extension's status and planned features, continue on to the [Project Status and Roadmap page](Project Status and Roadmap).
+
+For an explanation of the permissions used, continue on to the [Explanation of Permissions page](Explanation of Permissions).
+
+If you have questions, suggestions, or problems, continue on to the [Support page](Support) first.

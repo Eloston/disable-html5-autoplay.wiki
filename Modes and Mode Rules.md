@@ -1,5 +1,3 @@
-[Go back to Home](/Eloston/disable-html5-autoplay/wiki/)
-
 ##Terminology
 
 A Mode is what functionality the extension disables on a page. Currently, there are only two modes:

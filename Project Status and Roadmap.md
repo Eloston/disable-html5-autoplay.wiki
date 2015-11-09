@@ -1,5 +1,3 @@
-[Go back to Home](/Eloston/disable-html5-autoplay/wiki/)
-
 ##Status
 
 This extension is under heavy development.
