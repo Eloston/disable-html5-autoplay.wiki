@@ -29,7 +29,7 @@ Follow the steps above.
 
 First, see if feature Y is already on the [Issue Tracker](/Eloston/disable-html5-autoplay/issues). If not, then create a new issue or request it on the webstore (NOT in a review).
 
-####I am running an old version of Chrome or Opera, and nothing is working!
+####I am running an old version of Chrome or Opera, and I encountered a problem
 
 As of version 0.6, the minimum supported browser versions are Chrome/Chromium 44 and Opera 31. The extension will crash on older versions.
 
