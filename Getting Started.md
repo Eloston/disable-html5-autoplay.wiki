@@ -1,5 +1,5 @@
 **Notice for users of old browser versions:**
-It is recommended that you upgrade to the latest version, as it is the most tested. Continue to the [Support page](Support) to see what browser versions are supported.
+[Read more about using an older browser here](Support#i-am-running-an-old-version-of-chrome-or-opera-and-i-encountered-a-problem)
 
 After installation, you must reload any tabs you already opened for the extension to take effect.
 
