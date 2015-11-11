@@ -1,3 +1,6 @@
+**Notice for users of old browser versions**
+It is recommended that you upgrade to the latest version, as it is the most tested. Continue to the [Support page](Support) to see what browser versions are supported.
+
 After installation, you must reload any tabs you already opened for the extension to take effect.
 
 By default, Disable HTML5 Autoplay will prevent autoplaying without any user intervention. Media with playback controls should function normally when used. If the media does not have any playback controls, try right-clicking on the media and click "Show controls".
