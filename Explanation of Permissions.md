@@ -11,7 +11,7 @@ Used for the following:
  * Detect when a tab navigates to a new page, so the extension can set the correct [Mode](Modes and Mode Rules) for the page.
  * Run content scripts on the page, which disables autoplaying on the page. Content scripts are not run if the Mode is set to disable nothing.
 
-#####<all_urls>
+#####\<all_urls>
 Used to run content scripts via `chrome.tabs.executeScript`. Content scripts are what disable autoplaying.
 
 #####storage
