@@ -1,6 +1,6 @@
 ###Permission (as shown by the web browser)
 #####Read and change all your data on the websites you visit
-This is caused by the `<all_urls>` permission in the `manifest.json` file. The extension does not modify the page, except create hooks to media in JavaScript and modify [HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement).
+This is caused by the `<all_urls>` permission in the `manifest.json` file. The extension does not modify the page, except for JavaScript hooks on media.
 
 #####Read your browsing history
 This extension does not have access to your browsing history. This message is most likely caused by the `<all_urls>` or `webNavigation` permission declared in the `manifest.json` file. Both of these permissions give me indrect access to the a tab's URL. I use the URL from `webNavigation` only for [Mode Rules](Modes and Mode Rules).
