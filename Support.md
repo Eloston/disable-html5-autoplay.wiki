@@ -11,19 +11,30 @@ DO NOT leave them in a review. I may not see them if you leave it in a review.
 
 ####Media on site X still autoplays
 
-Before reporting anything, try the following first:
+This may be a bug with the extension. Before reporting anything, try the following first:
 * Ensure that the media is HTML5 media and not a Flash-based media player
 * Try setting the Mode to "Nothing" or disabling the extension entirely to see if the behavior changes
 * See if the problem is already on the [Issue Tracker](/Eloston/disable-html5-autoplay/issues)
+* Disable other extensions that make changes to the page
 
 Then, leave a issue report on the [Issue Tracker](/Eloston/disable-html5-autoplay/issues) or on the webstore (NOT in a review) with the following:
 * The URL to X (or steps to get to the page that breaks)
 * What media on the page breaks (if there is multiple)
 * Steps that cause it to break
+* The extension version, browser version, OS
+* Anything else that may be related to this issue
 
 ####This extension prevents site X from playing media
 
 Follow the steps above.
+
+####I found a problem with this extension. How do I report it?
+
+Leave a issue report on the [Issue Tracker](/Eloston/disable-html5-autoplay/issues) or on the webstore (NOT in a review) with the following:
+* The functionality that broke
+* Steps to reproduce this issue
+* The extension version, browser version, OS
+* Anything else that may be related to this issue
 
 ####Could you add feature Y?
 
