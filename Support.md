@@ -21,7 +21,7 @@ Then, leave a issue report on the [Issue Tracker](/Eloston/disable-html5-autopla
 * The URL to X (or steps to get to the page that breaks)
 * What media on the page breaks (if there is multiple)
 * Steps that cause it to break
-* The extension version, browser version, OS
+* The extension version, browser version, and OS type
 * Anything else that may be related to this issue
 
 ####This extension prevents site X from playing media
@@ -33,7 +33,7 @@ Then, leave a issue report on the [Issue Tracker](/Eloston/disable-html5-autopla
 Leave a issue report on the [Issue Tracker](/Eloston/disable-html5-autoplay/issues) or on the webstore (NOT in a review) with the following:
 * The functionality that broke
 * Steps to reproduce this issue
-* The extension version, browser version, OS
+* The extension version, browser version, and OS type
 * Anything else that may be related to this issue
 
 ####Could you add feature Y?
