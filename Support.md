@@ -26,7 +26,7 @@ Then, leave a issue report on the [Issue Tracker](/Eloston/disable-html5-autopla
 
 ####This extension prevents site X from playing media
 
-Follow the steps above.
+[Follow the steps here.](Support#media-on-site-x-still-autoplays)
 
 ####I found a problem with this extension. How do I report it?
 
