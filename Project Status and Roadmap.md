@@ -2,7 +2,7 @@
 
 This extension is under heavy development.
 
-As of now (October 2015), I do not have much spare time to work on the extension. This should change by December 2015.
+See the [Milestones page](https://github.com/Eloston/disable-html5-autoplay/milestones) for more information.
 
 ##Roadmap
 

@@ -53,4 +53,6 @@ Please see the [Explanation of Permissions page](Explanation of Permissions) for
 
 As of version 0.6, the minimum supported browser versions are Chrome/Chromium 44 and Opera 31. The extension will crash on older versions.
 
-If you are running at least Chrome/Chromium 42 and Opera 29, there is [a workaround by adding a command-line flag documented here](https://googlechrome.github.io/samples/computed-properties-es6/index.html).
+If you are running at least Chrome/Chromium 42 or Opera 29, you can use one of the following workarounds:
+* Add `--args --js-flags="--harmony-computed-property-names"` to your command-line arguments
+* Go to `chrome://flags/#enable-javascript-harmony` and click Enable on the highlighted flag.
