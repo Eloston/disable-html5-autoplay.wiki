@@ -8,6 +8,6 @@ To install, [follow the instructions in the README](https://github.com/Eloston/d
 
 I aim to keep all activity regarding the extension transparent. The extension's source code is [on the main GitHub project page](https://github.com/Eloston/disable-html5-autoplay). If you have questions, suggestions, or issues to report, consult the [Support](Support) page.
 
-Use the sidebar on the right for navigation.
+The sidebar on the right has links to all pages on the Wiki.
 
 If you are a new user, continue on to the [Getting Started page](Getting Started).
