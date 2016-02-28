@@ -6,7 +6,7 @@ In addition to removing the HTML `autoplay` attribute from media elements, Disab
 
 To install, [follow the instructions in the README](https://github.com/Eloston/disable-html5-autoplay/blob/master/README.md#installation).
 
-I aim to keep all activity regarding the extension transparent. The extension's source code is [right here on the main GitHub project page](https://github.com/Eloston/disable-html5-autoplay). If you have questions, suggestions, or issues to report, make sure to check the [Support](Support) page and the other pages on this Wiki first.
+I aim to keep all activity regarding the extension transparent. The extension's source code is [on the main GitHub project page](https://github.com/Eloston/disable-html5-autoplay). If you have questions, suggestions, or issues to report, consult the [Support](Support) page.
 
 Use the sidebar on the right for navigation.
 
