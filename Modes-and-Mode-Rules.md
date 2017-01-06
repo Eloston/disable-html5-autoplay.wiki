@@ -1,9 +1,9 @@
 ##Terminology
 
 A Mode is what functionality the extension disables on a page. Currently, there are only two modes:
-* Autoplay - Only autoplay is disabled on the page.
-* Nothing - No features are disabled on the page.
-When disabling autobuffering is implemented, a third Mode will be added. See the [Project Status and Roadmap page](Project Status and Roadmap) for more information.
+* `autoplay-only` - Only autoplay is disabled on the page.
+* `nothing` - No features are disabled on the page.
+When disabling autobuffering is implemented, a third Mode (`autobuffer-and-autoplay`) will be added. See the [Project Status and Roadmap page](Project Status and Roadmap) for more information.
 
 A Mode Rule is a setting for a domain that specifies what mode that pages from that domain will have.
 
