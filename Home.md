@@ -1,4 +1,4 @@
-##Welcome to the Disable HTML5 Autoplay wiki!
+## Welcome to the Disable HTML5 Autoplay wiki!
 
 Disable HTML5 Autoplay is an extension for Chromium-based web browsers. It does exactly what it says: disable HTML5 audio and video autoplaying.
 
