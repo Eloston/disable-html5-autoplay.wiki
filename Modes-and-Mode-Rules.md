@@ -30,7 +30,7 @@ example.com autoplay-only # Disable autoplay on example.com and *.example.com (e
 another.example.com nothing # Do not disable anything on another.example.com and *.another.example.com
 
 # Mode Rules with the same domain name are not allowed
-#another.example.com autoplay-only
+another.example.com autoplay-only
 
 # Setting Mode Rules via the Browser Action Popup will automatically modify Mode Rules here
 # Only the Mode Rule that matches a page's domain name EXACTLY will be modified
