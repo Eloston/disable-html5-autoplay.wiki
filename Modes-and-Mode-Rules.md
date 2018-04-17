@@ -13,7 +13,7 @@ A Mode Rules List is a collection of Mode Rules. It is viewed and stored (in the
 
 NOTE: There is no "whitelist" concept defined in the extension. The Mode Rules List provides equivalent functionality, but it has features that go beyond a whitelist. Please do not use "whitelist" as an alias for Mode Rules List.
 
-##Mode Rules List Format and Behavior
+## Mode Rules List Format and Behavior
 
 Here's an example of a Mode Rules List that explains everything:
 
