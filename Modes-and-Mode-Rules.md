@@ -1,4 +1,4 @@
-##Terminology
+## Terminology
 
 A Mode is what functionality the extension disables on a page. Currently, there are only two modes:
 * `autoplay-only` - Only autoplay is disabled on the page.
